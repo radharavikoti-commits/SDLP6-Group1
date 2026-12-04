@@ -1,0 +1,11 @@
+{
+  "applicant_id": "APP-PRIYA",
+  "p_bad": 0.39,
+  "threshold": 0.17,
+  "decision": "reject",
+  "reasons": [
+    "Your credit history is short or shows past problems",
+    "Your EMI would take a large share of your income"
+  ],
+  "model_version": "pl-credit-v0.1"
+}

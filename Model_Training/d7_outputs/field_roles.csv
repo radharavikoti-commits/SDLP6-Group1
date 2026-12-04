@@ -1,0 +1,34 @@
+column,role
+applicant_id,not used
+full_name,not used
+phone_number,not used
+checking_account_status,model input
+loan_duration_months,model input
+credit_history,model input
+loan_purpose,model input
+loan_amount_inr,model input
+savings_balance,model input
+employment_duration,model input
+emi_pct_of_income,model input
+marital_status,protected (fairness tests only)
+other_debtors_guarantors,model input
+years_at_current_residence,model input
+property_owned,model input
+age,protected (fairness tests only)
+other_loans_with,model input
+housing,model input
+existing_credits_count,model input
+job_type,model input
+dependents_count,model input
+has_phone,model input
+gender,protected (fairness tests only)
+age_band,protected (fairness tests only)
+foreign_worker,protected (fairness tests only)
+repayment_outcome,label
+consent_credit_assessment,not used
+consent_marketing,not used
+lsp_source,not used
+application_timestamp,not used
+region_tag,not used
+is_test_record,not used
+dataset_version,not used

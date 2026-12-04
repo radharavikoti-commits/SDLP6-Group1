@@ -1,0 +1,69 @@
+{
+  "model_version": "pl-credit-v0.1",
+  "champion": "logistic regression",
+  "owner": "Amit (Modelling lead)",
+  "trained_on": "2026-12-04",
+  "seed": 42,
+  "data_file": "india_credit_data_derived_from_uci_statlog_german_credit_data.csv",
+  "data_sha256": "1364f33d9237a11328a5ec231e2dac9ec4e80ab64206713d6733b18467e30b21",
+  "dataset_version": "D3-v0.1",
+  "rows_used": 962,
+  "excluded_no_consent": 38,
+  "features": [
+    "checking_account_status",
+    "loan_duration_months",
+    "credit_history",
+    "loan_purpose",
+    "loan_amount_inr",
+    "savings_balance",
+    "employment_duration",
+    "emi_pct_of_income",
+    "other_debtors_guarantors",
+    "years_at_current_residence",
+    "property_owned",
+    "other_loans_with",
+    "housing",
+    "existing_credits_count",
+    "job_type",
+    "dependents_count",
+    "has_phone"
+  ],
+  "excluded_protected": [
+    "gender",
+    "marital_status",
+    "age",
+    "age_band",
+    "foreign_worker"
+  ],
+  "not_used": [
+    "applicant_id",
+    "full_name",
+    "phone_number",
+    "consent_credit_assessment",
+    "consent_marketing",
+    "lsp_source",
+    "application_timestamp",
+    "region_tag",
+    "is_test_record",
+    "dataset_version"
+  ],
+  "threshold_p_bad": 0.17,
+  "lr_params": {
+    "model__C": 3
+  },
+  "gb_params": {
+    "model__learning_rate": 0.1,
+    "model__max_depth": 2,
+    "model__n_estimators": 100,
+    "model__subsample": 0.8
+  },
+  "cv_auc": {
+    "lr": 0.777,
+    "gb": 0.795
+  },
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}
